@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Diagnóstico de Habilidades Blandas</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="topbar">
+      <h1 class="topbar-title">Sistema de Evaluación de Habilidades Blandas</h1>
+    </header>
+    <!-- HOME -->
+    <div id="home" class="screen activa">
+      <div class="home-header">
+        <h1 class="titulo-principal">Diagnóstico de Habilidades Blandas</h1>
+        <p class="subtitulo">Selecciona un área para comenzar tu evaluación</p>
+      </div>
+
+      <div class="areas-container">
+        <div class="card" onclick="mostrarSeccion('liderazgo')">
+          <h2>Liderazgo</h2>
+          <p>Descubre tu estilo predominante</p>
+        </div>
+
+        <div class="card" onclick="mostrarSeccion('inteligencia')">
+          <h2>Inteligencia Emocional</h2>
+          <p>Evalúa tu gestión emocional</p>
+        </div>
+
+        <div class="card" onclick="mostrarSeccion('comunicacion')">
+          <h2>Comunicación Efectiva</h2>
+          <p>Evalúa tu capacidad comunicativa</p>
+        </div>
+
+        <div class="card" onclick="mostrarSeccion('tiempo')">
+          <h2>Administración del Tiempo</h2>
+          <p>Evalúa tu gestión y productividad</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIDERAZGO -->
+    <div id="liderazgo" class="screen">
+      <button class="btn-volver" onclick="volver()">← Volver</button>
+      <h2>Test de Estilos de Liderazgo</h2>
+
+      <div id="preguntas"></div>
+
+      <button class="btn-resultado" onclick="calcularLiderazgo()">
+        Calcular Resultado
+      </button>
+
+      <div id="resultadoLiderazgo" class="resultado"></div>
+    </div>
+
+    <!-- INTELIGENCIA EMOCIONAL -->
+    <div id="inteligencia" class="screen">
+      <button class="btn-volver" onclick="volver()">← Volver</button>
+      <h2>Test de Inteligencia Emocional</h2>
+
+      <div id="preguntasIE"></div>
+
+      <button class="btn-resultado" onclick="calcularIE()">
+        Calcular Resultado
+      </button>
+
+      <div id="resultadoIE" class="resultado"></div>
+    </div>
+
+    <!-- COMUNICACIÓN -->
+    <div id="comunicacion" class="screen">
+      <button class="btn-volver" onclick="volver()">← Volver</button>
+      <h2>Test de Comunicación Efectiva</h2>
+
+      <div id="preguntasComunicacion"></div>
+
+      <button class="btn-resultado" onclick="calcularComunicacion()">
+        Calcular Resultado
+      </button>
+
+      <div id="resultadoComunicacion" class="resultado"></div>
+    </div>
+
+    <!-- ADMINISTRACIÓN DEL TIEMPO -->
+    <div id="tiempo" class="screen">
+      <button class="btn-volver" onclick="volver()">← Volver</button>
+      <h2>Test de Administración del Tiempo</h2>
+
+      <div id="preguntasTiempo"></div>
+
+      <button class="btn-resultado" onclick="calcularTiempo()">
+        Calcular Resultado
+      </button>
+
+      <div id="resultadoTiempo" class="resultado"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
